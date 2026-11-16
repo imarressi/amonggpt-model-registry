@@ -1,55 +1,15 @@
 {
-  "generated_at": "2026-11-09T18:50:58.526Z",
+  "generated_at": "2026-11-16T18:36:55.987Z",
   "alerts": [
     {
-      "level": "error",
-      "code": "slot-suspended",
-      "message": "moonshot/economy (moonshotai/kimi-k2.5) suspended: model expires 2026-11-18 (within the 14-day horizon)"
+      "level": "warning",
+      "code": "price-change",
+      "message": "deepseek/economy (deepseek/deepseek-v4-flash-0731) prompt_per_token moved 38.2%"
     },
     {
       "level": "warning",
       "code": "price-change",
-      "message": "meta/economy (meta-llama/llama-3.3-70b-instruct) prompt_per_token moved 490.0%"
-    },
-    {
-      "level": "warning",
-      "code": "price-change",
-      "message": "meta/economy (meta-llama/llama-3.3-70b-instruct) completion_per_token moved 146.9%"
-    },
-    {
-      "level": "warning",
-      "code": "price-change",
-      "message": "meta/flagship (meta-llama/llama-4-maverick) prompt_per_token moved 86.7%"
-    },
-    {
-      "level": "warning",
-      "code": "price-change",
-      "message": "meta/flagship (meta-llama/llama-4-maverick) completion_per_token moved 53.3%"
-    },
-    {
-      "level": "warning",
-      "code": "price-change",
-      "message": "deepseek/economy (deepseek/deepseek-v4-flash-0731) prompt_per_token moved -63.5%"
-    },
-    {
-      "level": "warning",
-      "code": "price-change",
-      "message": "deepseek/economy (deepseek/deepseek-v4-flash-0731) completion_per_token moved 26.1%"
-    },
-    {
-      "level": "warning",
-      "code": "price-change",
-      "message": "deepseek/flagship (deepseek/deepseek-v4-pro) prompt_per_token moved -44.1%"
-    },
-    {
-      "level": "warning",
-      "code": "price-change",
-      "message": "deepseek/flagship (deepseek/deepseek-v4-pro) completion_per_token moved -44.1%"
-    },
-    {
-      "level": "error",
-      "code": "slot-deactivated",
-      "message": "moonshot/economy went active → suspended: model expires 2026-11-18 (within the 14-day horizon)"
+      "message": "deepseek/economy (deepseek/deepseek-v4-flash-0731) completion_per_token moved -40.0%"
     }
   ]
 }

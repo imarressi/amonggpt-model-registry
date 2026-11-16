@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T18:50:58.526Z",
+  "generated_at": "2026-11-16T18:36:55.987Z",
   "candidates": [
     {
       "brand_id": "openai",
@@ -43,22 +43,22 @@
     },
     {
       "brand_id": "google",
+      "model_id": "google/gemma-3-27b-it",
+      "prompt_per_mtok": 0.08,
+      "completion_per_mtok": 0.35,
+      "est_cost_per_call_usd": 0.0001655,
+      "vs_economy_pct": -71,
+      "context_length": 131072,
+      "note": "cheaper than the current economy pick; not promoted — requires review and a policy PR"
+    },
+    {
+      "brand_id": "google",
       "model_id": "google/gemma-4-26b-a4b-it",
       "prompt_per_mtok": 0.09,
       "completion_per_mtok": 0.3,
       "est_cost_per_call_usd": 0.000174,
       "vs_economy_pct": -69,
       "context_length": 262144,
-      "note": "cheaper than the current economy pick; not promoted — requires review and a policy PR"
-    },
-    {
-      "brand_id": "google",
-      "model_id": "google/gemma-3-27b-it",
-      "prompt_per_mtok": 0.08,
-      "completion_per_mtok": 0.44999999999999996,
-      "est_cost_per_call_usd": 0.0001785,
-      "vs_economy_pct": -69,
-      "context_length": 131072,
       "note": "cheaper than the current economy pick; not promoted — requires review and a policy PR"
     },
     {
@@ -87,17 +87,7 @@
       "prompt_per_mtok": 0.02,
       "completion_per_mtok": 0.04,
       "est_cost_per_call_usd": 0.0000352,
-      "vs_economy_pct": -96,
-      "context_length": 131072,
-      "note": "cheaper than the current economy pick; not promoted — requires review and a policy PR"
-    },
-    {
-      "brand_id": "meta",
-      "model_id": "meta-llama/llama-3.2-3b-instruct",
-      "prompt_per_mtok": 0.049999999999999996,
-      "completion_per_mtok": 0.33,
-      "est_cost_per_call_usd": 0.00011789999999999999,
-      "vs_economy_pct": -88,
+      "vs_economy_pct": -97,
       "context_length": 131072,
       "note": "cheaper than the current economy pick; not promoted — requires review and a policy PR"
     },
@@ -107,7 +97,7 @@
       "prompt_per_mtok": 0.09999999999999999,
       "completion_per_mtok": 0.3,
       "est_cost_per_call_usd": 0.00018899999999999999,
-      "vs_economy_pct": -81,
+      "vs_economy_pct": -84,
       "context_length": 1310720,
       "note": "cheaper than the current economy pick; not promoted — requires review and a policy PR"
     },
@@ -117,7 +107,7 @@
       "prompt_per_mtok": 0.18,
       "completion_per_mtok": 0.18,
       "est_cost_per_call_usd": 0.0002934,
-      "vs_economy_pct": -70,
+      "vs_economy_pct": -75,
       "context_length": 163840,
       "note": "cheaper than the current economy pick; not promoted — requires review and a policy PR"
     },
@@ -127,38 +117,8 @@
       "prompt_per_mtok": 0.35,
       "completion_per_mtok": 1,
       "est_cost_per_call_usd": 0.000655,
-      "vs_economy_pct": -34,
+      "vs_economy_pct": -43,
       "context_length": 524288,
-      "note": "cheaper than the current economy pick; not promoted — requires review and a policy PR"
-    },
-    {
-      "brand_id": "deepseek",
-      "model_id": "deepseek/deepseek-v4.1-flash-1017",
-      "prompt_per_mtok": 0.006,
-      "completion_per_mtok": 0.5,
-      "est_cost_per_call_usd": 0.000074,
-      "vs_economy_pct": -29,
-      "context_length": 1048576,
-      "note": "cheaper than the current economy pick; not promoted — requires review and a policy PR"
-    },
-    {
-      "brand_id": "moonshot",
-      "model_id": "moonshotai/kimi-k2",
-      "prompt_per_mtok": 0.5700000000000001,
-      "completion_per_mtok": 2.3,
-      "est_cost_per_call_usd": 0.001154,
-      "vs_economy_pct": -6,
-      "context_length": 131072,
-      "note": "cheaper than the current economy pick; not promoted — requires review and a policy PR"
-    },
-    {
-      "brand_id": "moonshot",
-      "model_id": "moonshotai/kimi-k2-0905",
-      "prompt_per_mtok": 0.6,
-      "completion_per_mtok": 2.5,
-      "est_cost_per_call_usd": 0.001225,
-      "vs_economy_pct": 0,
-      "context_length": 262144,
       "note": "cheaper than the current economy pick; not promoted — requires review and a policy PR"
     },
     {
