@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-23T20:17:24.958Z",
-  "catalog_model_count": 476,
-  "registry_version": "2026-11-23-ae13de7",
+  "checked_at": "2026-11-30T21:28:31.841Z",
+  "catalog_model_count": 469,
+  "registry_version": "2026-11-30-cced541",
   "warn_after_hours": 192,
   "block_after_hours": 240
 }
